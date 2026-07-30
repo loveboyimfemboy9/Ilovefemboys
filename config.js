@@ -1,0 +1,5 @@
+{
+  "token": "MTUzMjMwOTIwMjIwNTI3ODMxOQ.G9NS0H.p9bi0zvWScmiHSND6dEBjXHMFju2fLiHrsPnb0",
+  "clientId": "1532309202205278319",
+  "guildId": "1530199860073205862"
+}
